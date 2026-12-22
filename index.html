@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <base href="./">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.png">
+  <title>Let Express | Trade-in Demo</title>
+  <style>
+    @font-face {font-family:Noto;src:url(assets/assets/fonts/NotoSansThai-Regular.ttf)}
+    @font-face {font-family:Noto;src:url(assets/assets/fonts/NotoSansThai-Bold.ttf);font-weight:700}
+    * {box-sizing:border-box}
+    body {margin:0;color:#18181b}
+    #gate {background:#fff;inset:0;position:fixed;z-index:2147483646;overflow:auto;font:16px Noto,system-ui,sans-serif}
+    #gate main {min-height:100%;display:grid;grid-template-columns:1fr 1fr}
+    #gate section {align-self:center;width:min(390px,80%);margin:44px auto}
+    #gate .brand {display:block;width:151px;height:40px;object-fit:cover;object-position:center;transform-origin:left}
+    #gate .logo {display:block;width:151px;height:39px;overflow:hidden;position:relative}
+    #gate .logo img {width:252px;position:absolute;left:-51px;top:-70px}
+    #gate .overline {margin:60px 0 10px;letter-spacing:.14em;font-weight:700;font-size:12px;color:#aa4602}
+    #gate h1 {font-size:clamp(25px,3.6vw,36px);letter-spacing:-.02em;line-height:1.26;margin:0}
+    #gate .intro {margin:13px 0 32px;color:#5d5e64;line-height:1.6}
+    #gate label {font-weight:700;font-size:14px}
+    #gate .input {position:relative;margin:7px 0 16px}
+    #gate input {padding:16px 72px 16px 16px;width:100%;height:58px;font:inherit;font-size:17px;border-radius:14px;border:1px solid #babac1;background:#fff;color:#18181b}
+    #gate :focus-visible {outline:3px solid #e87116;outline-offset:3px}
+    #gate button {border:none;cursor:pointer;font:inherit;font-weight:700;background:none;color:inherit}
+    #gate #show {position:absolute;right:6px;top:6px;font-size:14px;color:#964001;height:46px;padding:0 12px}
+    #gate #enter {display:flex;align-items:center;justify-content:space-between;background:#f48222;width:100%;border-radius:14px;height:56px;padding:0 20px}
+    #gate #enter:hover {background:#ff952f}
+    #gate #enter:disabled {background:#ffdcc0;cursor:progress}
+    #gate #feedback {min-height:2.8em;margin:14px 0 0;font-size:14px;color:#a8281b}
+    #gate #feedback.busy {color:#44454d}
+    #gate aside {position:relative;background:#171819 url(cover.png) center center /cover}
+    #gate aside a {position:absolute;bottom:16px;right:18px;color:white;background:#18181bd9;padding:5px 10px;font-size:11px;border-radius:6px}
+    #gate small {color:#696970;font-size:13px}
+    @media(max-width:770px){
+      #gate main {display:flex;flex-direction:column}
+      #gate section {width:min(86%,400px);margin:0 auto;padding:36px 0 28px}
+      #gate aside {flex:1;min-height:148px;background-position:center 25%}
+      #gate .overline {margin-top:40px}
+      #gate h1 {font-size:clamp(25px,8vw,34px)}
+    }
+    @media(max-height:570px){#gate .overline{margin-top:22px}#gate section{padding-top:16px}}
+  </style>
+</head>
+<body>
+  <div id="gate">
+    <main>
+      <section>
+        <div class="logo"><img alt="Let Express" src="assets/assets/logo_Let_express.jpg"></div>
+        <div class="overline">TRADE-IN DEMO</div>
+        <h1>ทดลองใช้ Let Express</h1>
+        <p class="intro">ลองขายมือถือถึงบ้าน เปรียบเทียบราคาเทิร์น<br>และนัดรับหลายเครื่องจากร้านค้า</p>
+        <form autocomplete="off">
+          <label for="code">รหัสสำหรับทีม</label>
+          <div class="input">
+            <input id="code" type="password" required spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="กรอกรหัสเข้าเดโม" aria-describedby="feedback">
+            <button id="show" type="button" aria-controls="code">แสดง</button>
+          </div>
+          <button id="enter" type="submit"><span>เข้าเดโม</span><span aria-hidden="true">→</span></button>
+          <p id="feedback" role="status" aria-live="polite"></p>
+        </form>
+        <small>ใช้ข้อมูลตัวอย่างเท่านั้น ไม่มีการโอนเงินจริง</small>
+      </section>
+      <aside><a href="https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_Max_Desert_Titanium_Rear.png" target="_blank" rel="noopener noreferrer">ภาพโดย Padgriffin · CC BY 4.0</a></aside>
+    </main>
+  </div>
+  <script id="build" type="application/json">{"flutter":{"engineRevision":"692136cb6582dbfc5af3fb33c2515a069f2f66d0","wasmHashes":{"wimp.wasm":"e924eaafd801d41e017d178f3fd5cf8a417f641fe35c9ed34a4e1d7582283e0c","webparagraph/canvaskit.wasm":"0ce1b05082efdc8529550e8a01f6ff0593972d55525035010e26f5600aa9f254","skwasm.wasm":"e540fd5e8303b7b68ec2718cb49e9c421f8ade3075b15e02a7059a62654df9a1","chromium/canvaskit.wasm":"ae8ff1d858140f7b1300ced3fa89fb8c9dce0a400a0f4f1e11f6dcfb3315fdcf","canvaskit.wasm":"fbed517a43e82452404446683f00f2e876d835aed84410695759e67b6bb01cd3","skwasm_heavy.wasm":"565f5cc1cca6ab120f11934b105f01fec4b58b480c82e0889dca93af8e6f8635"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"},{}],"useLocalCanvasKit":true},"salt":"eMKT5xrDAsY3CPIWVEtezQ==","iterations":600000,"release":"78c293e71ac302c6"}</script>
+  <script src="flutter.js"></script>
+  <script type="module" src="unlock.js"></script>
+</body>
+</html>
